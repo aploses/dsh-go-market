@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-codearts",
-  "version": "1.0.8",
+  "version": "1.5.5",
   "title": {
     "zh": "码道",
     "en": "CodeArts"
@@ -11,5 +11,5 @@
   },
   "category": "productivity",
   "screenshots": [],
-  "homepage": "https://www.npmjs.com/package/dsh-go-codearts"
+  "homepage": "https://github.com/aploses/dsh-go-codearts"
 }
