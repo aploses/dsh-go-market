@@ -1,6 +1,6 @@
 {
   "name": "dsh-go-imagegen",
-  "version": "0.4.14",
+  "version": "0.5.2",
   "title": {
     "zh": "AI 画图",
     "en": "Image generation"
